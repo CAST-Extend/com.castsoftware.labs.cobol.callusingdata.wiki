@@ -92,12 +92,6 @@ New links will be created.
 
 ![Sample graphical view showing the referencing and referenced data](https://github.com/joseartero/com.castsoftware.labs.cobol.callusingdata/blob/53bbdb5ae340f7e86c1ddc8dc1d5f61f3d8e5240/LinksCreatedView.png)
 
-
-<a name="rules"></a>
-## List of quality rules
-none
-
-
 <a name="KnownIssues"></a>
 # Known issues
 none     
