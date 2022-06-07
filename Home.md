@@ -27,7 +27,7 @@ When your application contains COBOL programs executing CALL USING statements an
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions 8.3.0 and above. And will be also in future versions.   
+This extension is compatible with all AIP versions 8.3.26 and above. And will be also in future versions.   
 It has been tested with AIP 8.3.44.   
 It requires com.castsoftware.mainframe extension version 1.0.18-funcrel or later.
 
