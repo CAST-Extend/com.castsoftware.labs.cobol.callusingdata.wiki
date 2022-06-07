@@ -14,7 +14,6 @@ The extension is published under GNU Lesser General Public License v2.1.
 - [What results can you expect?](#expect)
    - [List of links between custom objects](#links)
    - [Sample graphical view in Enlighten](#graphical)
-- [Known issues](#KnownIssues)
 - [Release Notes](#RN)
 
 <a name="introduction"></a>
@@ -90,11 +89,7 @@ New links will be created.
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
 
-![Sample graphical view showing the referencing and referenced data](https://github.com/joseartero/com.castsoftware.labs.cobol.callusingdata/blob/53bbdb5ae340f7e86c1ddc8dc1d5f61f3d8e5240/LinksCreatedView.png)
-
-<a name="KnownIssues"></a>
-# Known issues
-none     
+![Sample graphical view showing the referencing and referenced data](https://github.com/joseartero/com.castsoftware.labs.cobol.callusingdata/blob/53bbdb5ae340f7e86c1ddc8dc1d5f61f3d8e5240/LinksCreatedView.png)   
 
 <a name="RN"></a>
 # Release Notes
