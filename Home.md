@@ -89,7 +89,8 @@ New links will be created.
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
 
-![Sample graphical view showing the referencing and referenced data](https://github.com/joseartero/com.castsoftware.labs.cobol.callusingdata/blob/53bbdb5ae340f7e86c1ddc8dc1d5f61f3d8e5240/LinksCreatedView.png)   
+![Sample graphical view showing the referencing and referenced data]
+(https://github.com/CAST-Extend/com.castsoftware.labs.cobol.callusingdata/blob/c2426cd191d903e40c3cadf647b4f84a5c13c3ed/LinksCreatedView.png)  
 
 <a name="RN"></a>
 # Release Notes
