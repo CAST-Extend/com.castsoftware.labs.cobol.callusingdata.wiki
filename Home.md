@@ -87,7 +87,7 @@ New links will be created.
 | REFER           | COBOL Data      | COBOL Data      |  REFER link between the Cobol Data defined in the Linkage Section of the callee and the referenced one defined in the caller (from 1.0.2, REFER links are created in both directions) |
 
 <a name="graphical"></a>
-## Sample graphical view in Enlighten
+## Sample Imaging view
 
 ![Sample graphical view showing the referencing and referenced data](https://github.com/CAST-Extend/com.castsoftware.labs.cobol.callusingdata/blob/dc7a35f20bf512ec094fff6bde2341d7b2581d4b/LinksCreatedView.png)  
 
