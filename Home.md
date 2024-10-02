@@ -84,7 +84,7 @@ New links will be created.
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| REFER           | COBOL Data      | COBOL Data      |  REFER link between the Cobol Data defined in the Linkage Section of the callee and the referenced one defined in the caller |
+| REFER           | COBOL Data      | COBOL Data      |  REFER link between the Cobol Data defined in the Linkage Section of the callee and the referenced one defined in the caller (from 1.0.2, REFER links are created in both directions) |
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
@@ -99,3 +99,6 @@ New links will be created.
 
 ## Version 1.0.1 Release Notes
 * Performance improvement
+
+## Version 1.0.2 Release Notes
+* REFER link between Cobol Data are created in both directions to facilitate data usage investigation
