@@ -101,4 +101,4 @@ New links will be created.
 * Performance improvement
 
 ## Version 1.0.2 Release Notes
-* REFER link between Cobol Data are created in both directions to facilitate data usage investigation
+* REFER link between Cobol Data are created in both directions to facilitate data investigation
